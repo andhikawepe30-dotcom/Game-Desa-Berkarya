@@ -1,0 +1,6 @@
+{
+  "name": "Kampung Sebelah 3D",
+  "description": "Prototype game simulasi desa lokal Indonesia bergaya low-poly dengan karakter membal, rumah warga, warung, dan kontrol HP responsif.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
